@@ -1,7 +1,7 @@
 # 🎥 MovieBot — бот для просмотра фильмов и сериалов
 
 <div align="center">
-  <img src="https://via.placeholder.com/300x300.png?text=MovieBot+Logo" alt="MovieBot Logo" width="200"/>
+  <img src="https://github.com/user-attachments/assets/1e896bc8-5c20-4604-bf55-d3837d6c0026" alt="MovieBot Logo" width="200"/>
   
   [![Перейти к боту](https://img.shields.io/badge/Telegram-MovieBot-blue?style=for-the-badge&logo=telegram)](https://t.me/CinemaWatchProjectBot)
 </div>
