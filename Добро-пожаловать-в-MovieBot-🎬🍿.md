@@ -1,4 +1,4 @@
-# MovieBot — Telegram-бот для просмотра фильмов и сериалов.
+##  MovieBot — Telegram-бот для просмотра фильмов и сериалов.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/07adb212-0b9d-4afe-a66c-77417558a3fa" alt="Логотип MovieBot" width="200"/>
