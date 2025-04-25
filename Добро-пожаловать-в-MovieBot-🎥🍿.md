@@ -1,7 +1,7 @@
 # 🎬 Добро пожаловать в MovieBot Wiki!  
 
 <div align="center">
-  <img src="https://via.placeholder.com/300x300.png?text=MovieBot+Logo" alt="Логотип MovieBot" width="200"/>
+  <img src="https://github.com/user-attachments/assets/07adb212-0b9d-4afe-a66c-77417558a3fa" alt="Логотип MovieBot" width="200"/>
   
   [![Перейти к боту](https://img.shields.io/badge/Telegram-MovieBot-blue?style=for-the-badge&logo=telegram)](https://t.me/CinemaNovikovPrepelitsaBot)
 </div>
