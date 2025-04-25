@@ -31,8 +31,29 @@
 
 ## 🚀 Быстрый старт
 
-1. Перейдите в Telegram и найдите [@CinemaWatchProjectBot](https://t.me/CinemaWatchProjectBot)
-2. Нажмите **СТАРТ**
-3. Используйте кнопки или команды для поиска фильмов
+### 📱 Telegram на телефоне
+
+1. Установите Telegram:
+   - [Android (Play Market)](https://play.google.com/store/apps/details?id=org.telegram.messenger)
+   - [iOS (App Store)](https://apps.apple.com/ru/app/telegram-messenger/id686449807)
+2. Войдите или зарегистрируйтесь
+3. Перейдите по ссылке 👉 [@CinemaWatchProjectBot](https://t.me/CinemaWatchProjectBot)
+
+---
+
+### 🌐 Telegram в браузере
+
+1. Откройте [Web Telegram](https://web.telegram.org/a/)
+2. Авторизуйтесь
+3. Перейдите к боту 👉 [@CinemaWatchProjectBot](https://t.me/CinemaWatchProjectBot)
+
+---
+
+### 🖥️ Telegram на компьютере
+
+1. Скачайте десктоп-приложение [Desktop Telegram](https://desktop.telegram.org/?setln=ru)
+2. Авторизуйтесь
+3. Перейдите к боту 👉 [@CinemaWatchProjectBot](https://t.me/CinemaWatchProjectBot)
 
 > ℹ️ Все страницы доступны через навигацию Wiki
+
