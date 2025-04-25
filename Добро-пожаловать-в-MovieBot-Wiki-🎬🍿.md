@@ -24,7 +24,7 @@
 ### ⚠️ [Ошибки и остановка операций](https://github.com/betr0dalf/telegrambotmovies/wiki/Ошибки-и-остановка)
 Что делать, если бот не отвечает или возникла проблема?
 
-### 🆘 [Контакты и поддержка](https://github.com/betr0dalf/telegrambotmovies/wiki/Обратная-связь)
+### 🆘 [Контакты и поддержка](https://github.com/betr0dalf/telegrambotmovies/wiki/Контакты-и-поддержка)
 Где задать вопрос или предложить улучшения?
 
 ---
